@@ -1,0 +1,7 @@
+/* Content sits above the fixed cave wall (z 0) and below the cursor trail (z 50). */
+.shell {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  overflow-x: clip;
+}

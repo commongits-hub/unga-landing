@@ -1,0 +1,30 @@
+.footer {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 28px var(--gutter) 48px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 3px solid var(--ink);
+  font: 500 14px var(--font-body);
+}
+
+.legal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 560px;
+}
+
+.disclaimer {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}

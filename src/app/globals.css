@@ -1,0 +1,75 @@
+:root {
+  /* Design tokens (handoff README) */
+  --ink: #2b211c;
+  --wall: #e2d1b0;
+  --cream: #efe3c8;
+  --sand: #d8c4a0;
+  --orange: #c98a3e;
+  --clay: #a8442f;
+  --yellow: #e2b448;
+  --salmon: #e8a58c;
+  --skin: #e0b78a;
+  --muted: #6e5e4e;
+  --muted-2: #4a3d33;
+  --on-dark-muted: #d8c9ad;
+  --on-dark-muted-2: #a8977d;
+  --up: #9fd36a;
+  --down: #ff8a6a;
+  --divider: #b9a98a;
+  --chart-bg: #1d1612;
+  --header-bg: rgba(233, 220, 194, 0.92);
+
+  --font-display: var(--font-dirt), 'Rubik Dirt', sans-serif;
+  --font-body: var(--font-rubik), Rubik, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  --content-max: 1200px;
+  --gutter: 24px;
+  --section-gap: 88px;
+  --h2-size: clamp(40px, 5.5vw, 72px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg {
+  -webkit-user-drag: none;
+}
+
+body {
+  margin: 0;
+  background-color: var(--wall);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--clay);
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+button {
+  font-family: inherit;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}

@@ -1,0 +1,42 @@
+.grid {
+  gap: 16px;
+}
+
+.card {
+  border: 3px solid var(--ink);
+  border-radius: 20px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.phase {
+  font: 700 12px/1 var(--font-body);
+  letter-spacing: 0.1em;
+  opacity: 0.75;
+}
+
+.status {
+  font: 900 11px/1 var(--font-body);
+  letter-spacing: 0.08em;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  padding: 5px 8px;
+}
+
+.title {
+  font: 400 30px/1 var(--font-display);
+}
+
+.item {
+  font-size: 15px;
+  line-height: 1.4;
+}

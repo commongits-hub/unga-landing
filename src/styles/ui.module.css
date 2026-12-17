@@ -1,0 +1,58 @@
+/*
+ * Shared primitives.
+ *
+ * .lift — every bordered button / CTA link.
+ *   Hover: translate(-2px,-3px) and the hard shadow grows by 3px (4px if there was none), 140ms ease.
+ *   Set --lift-rest and --lift-hover per variant.
+ */
+.lift {
+  --lift-rest: 0 0 0 transparent;
+  --lift-hover: 4px 4px 0 var(--ink);
+  box-shadow: var(--lift-rest);
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+@media (hover: hover) {
+  .lift:hover:not(:disabled) {
+    transform: translate(-2px, -3px);
+    box-shadow: var(--lift-hover);
+  }
+}
+
+/* Hover shadow colors by surface */
+.onDark {
+  --lift-hover: 4px 4px 0 var(--orange);
+}
+
+.section {
+  scroll-margin-top: 96px;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter) var(--section-gap);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.h2 {
+  margin: 0;
+  font: 400 var(--h2-size) / 0.92 var(--font-display);
+}
+
+/* 4-card grid: 4 cols ≥1040, 2 cols ≥600, else 1. Never 3+1. */
+.grid4 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 600px) {
+  .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1040px) {
+  .grid4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

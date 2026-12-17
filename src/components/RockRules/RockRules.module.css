@@ -1,0 +1,26 @@
+.grid {
+  gap: 18px;
+}
+
+.card {
+  border: 3px solid var(--ink);
+  border-radius: 22px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.n {
+  font: 400 54px/1 var(--font-display);
+}
+
+.title {
+  font: 900 21px/1.15 var(--font-body);
+}
+
+.body {
+  font-size: 15px;
+  line-height: 1.5;
+}

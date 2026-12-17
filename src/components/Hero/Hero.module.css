@@ -1,0 +1,122 @@
+.hero {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 56px var(--gutter) 72px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.badge {
+  align-self: flex-start;
+  max-width: 100%;
+  font: 700 13px/1.35 var(--font-body);
+  background: var(--clay);
+  color: var(--cream);
+  padding: 6px 12px;
+  border-radius: 8px;
+  transform: rotate(-2deg);
+}
+
+.title {
+  font: 400 clamp(56px, 9vw, 124px) / 0.86 var(--font-display);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.accent {
+  color: var(--clay);
+}
+
+.lede {
+  font-size: 19px;
+  line-height: 1.5;
+  max-width: 470px;
+  text-wrap: pretty;
+}
+
+.ctas {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.cta {
+  text-decoration: none;
+  border: 3px solid var(--ink);
+  font: 900 17px var(--font-body);
+  padding: 16px 26px;
+  border-radius: 14px;
+}
+
+.ctaDark {
+  --lift-rest: 5px 5px 0 var(--clay);
+  --lift-hover: 8px 8px 0 var(--clay);
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.ctaDark:hover {
+  color: var(--cream);
+}
+
+.ctaOutline {
+  background: transparent;
+  color: var(--ink);
+}
+
+.ctaOutline:hover {
+  color: var(--ink);
+}
+
+.art {
+  position: relative;
+  aspect-ratio: 1;
+  max-width: 520px;
+  width: 100%;
+  justify-self: center;
+}
+
+.blob {
+  position: absolute;
+  inset: 0;
+  border: 3px solid var(--ink);
+  border-radius: 42% 58% 52% 48% / 50% 44% 56% 50%;
+  background: var(--sand);
+  overflow: hidden;
+}
+
+.man {
+  position: absolute;
+  inset: 4%;
+  width: 92%;
+  height: 92%;
+  display: block;
+}
+
+.quote {
+  position: absolute;
+  right: -6px;
+  bottom: 8%;
+  background: var(--cream);
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  padding: 12px 16px;
+  transform: rotate(3deg);
+  box-shadow: 4px 4px 0 var(--ink);
+  font: 900 16px var(--font-body);
+  max-width: 230px;
+}
+
+.quoteBy {
+  display: block;
+  font: 500 12px var(--font-body);
+  margin-top: 6px;
+}

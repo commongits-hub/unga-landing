@@ -1,0 +1,99 @@
+.card {
+  position: relative;
+  border: 3px solid var(--ink);
+  border-radius: 28px;
+  background: var(--orange);
+  padding: clamp(24px, 4vw, 44px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 32px;
+  box-shadow: 8px 8px 0 var(--ink);
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.body {
+  font-size: 17px;
+  line-height: 1.55;
+  max-width: 420px;
+}
+
+/*
+ * Fact grid: explicit column counts so it never wraps 3+1.
+ * 4 cols when the column is wide enough (≥1180px, or 560–819px where the card stacks), else 2×2.
+ */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  max-width: 560px;
+}
+
+@media (min-width: 560px) and (max-width: 819.98px) {
+  .facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1180px) {
+  .facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--cream);
+  padding: 10px 12px;
+}
+
+.factKey {
+  font: 700 11px/1 var(--font-body);
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.factValue {
+  font: 900 15px/1.15 var(--font-body);
+  overflow-wrap: anywhere;
+}
+
+.tokenomics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 12px;
+  align-content: start;
+}
+
+.tile {
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  background: var(--cream);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tileKey {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.tileValue {
+  font: 900 22px/1.1 var(--font-body);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}

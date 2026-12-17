@@ -1,0 +1,62 @@
+.wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 36px;
+  align-items: start;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.body {
+  font-size: 17px;
+  line-height: 1.55;
+  max-width: 400px;
+}
+
+.board {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 3px solid var(--ink);
+  border-radius: 22px;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 2px dashed var(--divider);
+}
+
+.rank {
+  font: 400 26px var(--font-display);
+}
+
+.who {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.name {
+  font: 900 16px var(--font-body);
+}
+
+.note {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.pnl {
+  font: 900 16px var(--font-body);
+  color: var(--clay);
+  font-variant-numeric: tabular-nums;
+}
